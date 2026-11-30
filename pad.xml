@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Manual</MASTER_PAD_EDITOR>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>zatera</Company_Name>
+    <Company_WebSite_URL>https://onlinebilllesco.pk/</Company_WebSite_URL>
+    <Contact_Info>
+      <Contact_Email>georgehalbart1@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>georgehalbart1@gmail.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>LESCO Bill Calculator</Program_Name>
+    <Program_Version>1.0.0</Program_Version>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_OS_Support>Windows 10,Windows 11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Category_Class>Home &amp; Hobby::Personal Finance</Program_Category_Class>
+    <File_Info>
+      <File_Size_Bytes>42576</File_Size_Bytes>
+      <File_Size_K>42</File_Size_K>
+      <File_Size_MB>0.041</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>LESCO bill calculator, electricity bill, browser extension</Keywords>
+      <Char_Desc_45>Estimate LESCO electricity bills</Char_Desc_45>
+      <Char_Desc_80>Estimate LESCO electricity bills using a browser extension.</Char_Desc_80>
+      <Char_Desc_250>Estimate LESCO electricity bills using tariff slabs, taxes, fuel price adjustments and peak tariffs. This independent browser extension provides estimates, not official bills. Actual charges may differ.</Char_Desc_250>
+      <Char_Desc_450>Estimate LESCO electricity bills using tariff slabs, taxes, fuel price adjustments and peak tariffs. This independent browser extension provides estimates, not official bills. Actual charges may differ.</Char_Desc_450>
+      <Char_Desc_2000>Estimate LESCO electricity bills using tariff slabs, taxes, fuel price adjustments and peak tariffs. This independent browser extension provides estimates, not official bills. Actual charges may differ.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://onlinebilllesco.pk/lesco-bill-calculator/</Application_Info_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/makover11/LESCO-Bill-Calculator/main/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/makover11/LESCO-Bill-Calculator/releases/download/v1.0.0/lesco-bill-calculator.zip</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
